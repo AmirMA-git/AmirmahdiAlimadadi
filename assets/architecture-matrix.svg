@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="1200" height="200" role="img" aria-label="Core Engineering and Leadership Architecture">
+  <rect width="1200" height="200" fill="#0F0D0E"/>
+  <rect x="0.5" y="0.5" width="1199" height="199" fill="none" stroke="#FFFFFF" stroke-opacity="0.12"/>
+
+  <!-- 4 Architectural Columns -->
+  <line x1="300" y1="0" x2="300" y2="200" stroke="#FFFFFF" stroke-opacity="0.10"/>
+  <line x1="600" y1="0" x2="600" y2="200" stroke="#FFFFFF" stroke-opacity="0.10"/>
+  <line x1="900" y1="0" x2="900" y2="200" stroke="#FFFFFF" stroke-opacity="0.10"/>
+
+  <!-- Top accent bars -->
+  <rect x="24" y="22" width="28" height="2.5" fill="#B66D77"/>
+  <rect x="324" y="22" width="28" height="2.5" fill="#B66D77"/>
+  <rect x="624" y="22" width="28" height="2.5" fill="#B66D77"/>
+  <rect x="924" y="22" width="28" height="2.5" fill="#B66D77"/>
+
+  <!-- Col 1 -->
+  <text x="24" y="48" fill="#E0A3AB" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.4">I // EXECUTIVE CTO</text>
+  <text x="24" y="76" fill="#F5F2F2" font-family="Georgia, serif" font-size="17" font-weight="700">Enterprise Platforms</text>
+  <text x="24" y="106" fill="#A99FA2" font-family="-apple-system, Segoe UI, sans-serif" font-size="12.5">• Technology Strategy &amp; Governance</text>
+  <text x="24" y="128" fill="#A99FA2" font-family="-apple-system, Segoe UI, sans-serif" font-size="12.5">• E-Commerce, B2B CRM &amp; SDSP</text>
+  <text x="24" y="150" fill="#A99FA2" font-family="-apple-system, Segoe UI, sans-serif" font-size="12.5">• Serialized Anti-Counterfeit Ops</text>
+  <text x="24" y="176" fill="#7D7275" font-family="ui-monospace, Menlo, monospace" font-size="10">PHP 8.3 · JS · SQL · RBAC</text>
+
+  <!-- Col 2 -->
+  <text x="324" y="48" fill="#E0A3AB" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.4">II // OT &amp; ICS DEFENSE</text>
+  <text x="324" y="76" fill="#F5F2F2" font-family="Georgia, serif" font-size="17" font-weight="700">Critical Infrastructure</text>
+  <text x="324" y="106" fill="#A99FA2" font-family="-apple-system, Segoe UI, sans-serif" font-size="12.5">• Modbus TCP &amp; S7comm Inspection</text>
+  <text x="324" y="128" fill="#A99FA2" font-family="-apple-system, Segoe UI, sans-serif" font-size="12.5">• SCADA Fault &amp; Anomaly Detection</text>
+  <text x="324" y="150" fill="#A99FA2" font-family="-apple-system, Segoe UI, sans-serif" font-size="12.5">• CISO Hardening &amp; Threat Modeling</text>
+  <text x="324" y="176" fill="#7D7275" font-family="ui-monospace, Menlo, monospace" font-size="10">C++20 · CEH · PURDUE · SCADA</text>
+
+  <!-- Col 3 -->
+  <text x="624" y="48" fill="#E0A3AB" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.4">III // DEVOPS &amp; SECOPS</text>
+  <text x="624" y="76" fill="#F5F2F2" font-family="Georgia, serif" font-size="17" font-weight="700">Resilient Linux Fleets</text>
+  <text x="624" y="106" fill="#A99FA2" font-family="-apple-system, Segoe UI, sans-serif" font-size="12.5">• Zero-Downtime Blue-Green Cutover</text>
+  <text x="624" y="128" fill="#A99FA2" font-family="-apple-system, Segoe UI, sans-serif" font-size="12.5">• CIS Linux Hardening &amp; Drift Audit</text>
+  <text x="624" y="150" fill="#A99FA2" font-family="-apple-system, Segoe UI, sans-serif" font-size="12.5">• Encrypted DR Vaults &amp; Telemetry</text>
+  <text x="624" y="176" fill="#7D7275" font-family="ui-monospace, Menlo, monospace" font-size="10">BASH · LPIC-2 · CCNP · SYSTEMD</text>
+
+  <!-- Col 4 -->
+  <text x="924" y="48" fill="#E0A3AB" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.4">IV // APPLIED AI</text>
+  <text x="924" y="76" fill="#F5F2F2" font-family="Georgia, serif" font-size="17" font-weight="700">Autonomous Systems</text>
+  <text x="924" y="106" fill="#A99FA2" font-family="-apple-system, Segoe UI, sans-serif" font-size="12.5">• Agentic SecOps &amp; NetOps Triage</text>
+  <text x="924" y="128" fill="#A99FA2" font-family="-apple-system, Segoe UI, sans-serif" font-size="12.5">• AI Editorial Publishing Radar</text>
+  <text x="924" y="150" fill="#A99FA2" font-family="-apple-system, Segoe UI, sans-serif" font-size="12.5">• Graph Vision &amp; Biomedical EMG</text>
+  <text x="924" y="176" fill="#7D7275" font-family="ui-monospace, Menlo, monospace" font-size="10">PYTHON · MITRE · GRAPH AI · EMG</text>
+</svg>
