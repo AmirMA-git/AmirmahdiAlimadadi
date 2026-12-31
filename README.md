@@ -1,12 +1,16 @@
 <p align="center">
-  <img src="assets/banner-masthead.svg" alt="Amir M. Alimadadi — Chief Technology Officer & IT/OT Cybersecurity Engineer" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-masthead.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-masthead-light.svg" />
+    <img src="assets/banner-masthead.svg" alt="Amir M. Alimadadi — Chief Technology Officer & IT/OT Cybersecurity Engineer" width="100%" />
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://am-alimadadi.com">
-    <img src="https://img.shields.io/badge/Executive_Portfolio-am--alimadadi.com-B66D77?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+  <a href="https://am-alimadadi.com" target="_blank">
+    <img src="https://img.shields.io/badge/Executive_Portfolio-am--alimadadi.com-B66D77?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Executive Portfolio" />
   </a>
-  <a href="https://www.linkedin.com/in/amir-m-alimadadi">
+  <a href="https://www.linkedin.com/in/amir-m-alimadadi" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Amir_M._Alimadadi-1A1718?style=for-the-badge&logo=linkedin&logoColor=E0A3AB" alt="LinkedIn" />
   </a>
   <a href="mailto:info@am-alimadadi.com">
@@ -17,43 +21,89 @@
 
 ---
 
-### About Me
+### Executive Overview
 
-I am **Amir M. Alimadadi** (*Amirmahdi Alimadadi / امیرمهدی علیمددی*), a **Chief Technology Officer (CTO)**, **IT/OT Cybersecurity Engineer**, and **Enterprise AI Architect** focused on building resilient critical infrastructure, hardened Linux platforms, and production LLM systems.
+I am **Amir M. Alimadadi** (*Amirmahdi Alimadadi / امیرمهدی علیمددی*), a **Chief Technology Officer (CTO)**, **IT/OT Cybersecurity Engineer**, and **Enterprise AI Architect** specializing in mission-critical infrastructure, hardened Linux platforms, industrial control security, and deterministic LLM systems.
 
 - **Current Leadership**: Chief Technology Officer at **Tejarat Milan Hooshmand Aras (TMHA)** and Head of Technology Desk at **Adineh Press News Agency**.
-- **Prior Executive Mandates**: Chief Information Security Officer (**CISO**) at **Kimiya Johar Rah-e Abrisham** and **IT Infrastructure Manager** at **Adineh Press News Agency**.
-- **Open-Source Mission**: Most commercial systems I lead are hosted inside private corporate version-control repositories. This GitHub profile showcases **10 open-source, tested engineering repositories** across **Applied AI / LLM Infrastructure**, **OT/ICS Defense**, **DevOps & SecOps**, and **CTO Enterprise Architecture**.
+- **Prior Executive Tenure**: Chief Information Security Officer (**CISO**) at **Kimiya Johar Rah-e Abrisham** and **IT Infrastructure Manager** at **Adineh Press News Agency**.
+- **Open-Source Engineering Standard**: Most commercial platforms I direct operate inside private corporate repositories. This GitHub profile maintains **10 public, CI-verified, zero-bloat engineering repositories** spanning **AI/LLM Infrastructure**, **OT/ICS Defense**, **DevSecOps**, and **CTO Enterprise Architecture**.
 
 <p align="center">
-  <img src="assets/architecture-matrix.svg" alt="Core Engineering and Leadership Domains" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/architecture-matrix.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/architecture-matrix-light.svg" />
+    <img src="assets/architecture-matrix.svg" alt="Core Engineering and Leadership Domains" width="100%" />
+  </picture>
 </p>
 
 ---
 
-### Featured Open-Source Engineering Portfolio (10 Repositories)
+### Open-Source Engineering Portfolio (10 CI-Verified Repositories)
 
-#### AI, LLM & Agentic Systems
-| Repository | Stack | Engineering Focus |
-| :--- | :--- | :--- |
-| [**`mcp-router-gateway`**](https://github.com/AmirMA-git/mcp-router-gateway) | `Python` · `HTML/CSS/JS` | Multi-model LLM router with cost/latency selection, provider circuit breakers, TTL response cache, USD spend ledger, and a live observability dashboard. |
-| [**`rag-eval-bench`**](https://github.com/AmirMA-git/rag-eval-bench) | `Python` | Local-first RAG retrieval & groundedness evaluation suite implementing Okapi BM25, Precision@K, Recall@K, MRR, NDCG@K, and answer faithfulness checks. |
-| [**`llm-guardrail-proxy`**](https://github.com/AmirMA-git/llm-guardrail-proxy) | `Python` | Zero-dependency enterprise DLP proxy & SDK scrubbing PII, internal IPs, API keys, and private keys before outbound prompts reach external LLM APIs. |
-| [**`soc-triage-agent`**](https://github.com/AmirMA-git/soc-triage-agent) | `Python` | Deterministic + LLM-assisted SOC, NetOps & OT/ICS triage CLI mapping Linux, Cisco IOS, and industrial alerts into MITRE ATT&CK containment playbooks. |
+#### Applied AI, LLM Infrastructure & Agentic Systems
+| Repository | CI | Primary Stack | Architecture & Capabilities |
+| :--- | :---: | :--- | :--- |
+| [**`mcp-router-gateway`**](https://github.com/AmirMA-git/mcp-router-gateway) | ![CI](https://img.shields.io/github/actions/workflow/status/AmirMA-git/mcp-router-gateway/ci.yml?style=flat-square&label=CI) | `Python` · `HTML/CSS/JS` | Multi-model LLM router (`Ollama`, `vLLM`, `Gemini`, `Anthropic`) with cost/latency strategies, provider circuit breakers, TTL cache, USD ledger, and observability dashboard. |
+| [**`rag-eval-bench`**](https://github.com/AmirMA-git/rag-eval-bench) | ![CI](https://img.shields.io/github/actions/workflow/status/AmirMA-git/rag-eval-bench/ci.yml?style=flat-square&label=CI) | `Python` | Local-first RAG retrieval & groundedness evaluation suite computing Okapi BM25, Precision@K, Recall@K, MRR, NDCG@K, and faithfulness checks. |
+| [**`llm-guardrail-proxy`**](https://github.com/AmirMA-git/llm-guardrail-proxy) | ![CI](https://img.shields.io/github/actions/workflow/status/AmirMA-git/llm-guardrail-proxy/ci.yml?style=flat-square&label=CI) | `Python` | Zero-dependency enterprise DLP gateway & SDK redacting PII, RFC-1918 IPs, API keys, JWTs, and blocking PEM private keys before outbound LLM dispatch. |
+| [**`soc-triage-agent`**](https://github.com/AmirMA-git/soc-triage-agent) | ![CI](https://img.shields.io/github/actions/workflow/status/AmirMA-git/soc-triage-agent/ci.yml?style=flat-square&label=CI) | `Python` | Two-stage deterministic + optional local-LLM SOC/NetOps/OT triage CLI mapping Linux, Cisco IOS, and industrial alerts into MITRE containment playbooks. |
 
 #### OT/ICS Security, DevSecOps & CTO Enterprise Systems
-| Repository | Stack | Engineering Focus |
-| :--- | :--- | :--- |
-| [**`ics-packet-guard`**](https://github.com/AmirMA-git/ics-packet-guard) | `C++20` · `Python` · `JS` | Passive, zero-dependency Modbus TCP (502) & Siemens S7comm (102) deep packet inspector with MITRE ATT&CK for ICS alerting and an offline SCADA telemetry HMI. |
-| [**`linux-cis-auditor`**](https://github.com/AmirMA-git/linux-cis-auditor) | `Bash` · `Python` | Zero-dependency CIS Linux hardening auditor with fleet baseline configuration-drift detection and SARIF 2.1.0 CI reporting. |
-| [**`secret-hygiene-gate`**](https://github.com/AmirMA-git/secret-hygiene-gate) | `Python` | Pre-commit & CI secret-leak prevention scanner protecting Git repos and RAG datasets via vendor rules + Shannon entropy scoring (SARIF 2.1.0). |
-| [**`tls-posture-watch`**](https://github.com/AmirMA-git/tls-posture-watch) | `Python` | Defensive TLS certificate expiry, protocol version, and HTTP security header monitor (`HSTS`, `CSP`, `X-Frame-Options`) with Prometheus metrics. |
-| [**`nginx-ha-kit`**](https://github.com/AmirMA-git/nginx-ha-kit) | `Bash` · `Python` | Atomic Nginx blue/green cutover CLI with automatic rollback, AES-256 encrypted disaster-recovery vaults, and Prometheus endpoint probes. |
-| [**`serial-warranty-core`**](https://github.com/AmirMA-git/serial-warranty-core) | `PHP 8.3` · `JS` · `HTML/CSS` | Strict PHP 8.3 cryptographic HMAC-SHA256 anti-counterfeit serial minting, timing-safe warranty verification, duplicate-scan fraud detection, and ops dashboard. |
+| Repository | CI | Primary Stack | Architecture & Capabilities |
+| :--- | :---: | :--- | :--- |
+| [**`ics-packet-guard`**](https://github.com/AmirMA-git/ics-packet-guard) | ![CI](https://img.shields.io/github/actions/workflow/status/AmirMA-git/ics-packet-guard/ci.yml?style=flat-square&label=CI) | `C++20` · `Python` · `JS` | Passive, zero-dependency Modbus TCP (502) & Siemens S7comm (102) deep packet inspector with MITRE ATT&CK for ICS alerting and an offline SCADA telemetry HMI. |
+| [**`linux-cis-auditor`**](https://github.com/AmirMA-git/linux-cis-auditor) | ![CI](https://img.shields.io/github/actions/workflow/status/AmirMA-git/linux-cis-auditor/ci.yml?style=flat-square&label=CI) | `Bash` · `Python` | Zero-dependency CIS Benchmark Linux hardening auditor with fleet baseline drift comparison and SARIF 2.1.0 security reporting. |
+| [**`secret-hygiene-gate`**](https://github.com/AmirMA-git/secret-hygiene-gate) | ![CI](https://img.shields.io/github/actions/workflow/status/AmirMA-git/secret-hygiene-gate/ci.yml?style=flat-square&label=CI) | `Python` | Pre-commit & CI secret-leak prevention scanner protecting Git repos and RAG corpora via vendor rules + Shannon entropy scoring (SARIF 2.1.0). |
+| [**`tls-posture-watch`**](https://github.com/AmirMA-git/tls-posture-watch) | ![CI](https://img.shields.io/github/actions/workflow/status/AmirMA-git/tls-posture-watch/ci.yml?style=flat-square&label=CI) | `Python` | Defensive TLS certificate expiration, protocol version, and HTTP security header posture monitor (`HSTS`, `CSP`, `X-Frame-Options`) with Prometheus export. |
+| [**`nginx-ha-kit`**](https://github.com/AmirMA-git/nginx-ha-kit) | ![CI](https://img.shields.io/github/actions/workflow/status/AmirMA-git/nginx-ha-kit/ci.yml?style=flat-square&label=CI) | `Bash` · `Python` | Atomic Nginx blue/green upstream cutover with automatic rollback, AES-256 encrypted disaster-recovery vaults, and Prometheus endpoint probes. |
+| [**`serial-warranty-core`**](https://github.com/AmirMA-git/serial-warranty-core) | ![CI](https://img.shields.io/github/actions/workflow/status/AmirMA-git/serial-warranty-core/ci.yml?style=flat-square&label=CI) | `PHP 8.3` · `JS` · `HTML/CSS` | Strict PHP 8.3 cryptographic HMAC-SHA256 anti-counterfeit serial minting, timing-safe warranty verification, duplicate-scan fraud detection, and ops dashboard. |
 
 ---
 
 ### Core Technology Stack
+
+<table>
+<tr>
+<td valign="top" width="33%">
+
+#### Systems, OT/ICS & Security
+<p align="left">
+  <img src="https://img.shields.io/badge/C%2B%2B20-161314?style=for-the-badge&logo=cplusplus&logoColor=E0A3AB" alt="C++20" />
+  <img src="https://img.shields.io/badge/Bash-161314?style=for-the-badge&logo=gnubash&logoColor=E0A3AB" alt="Bash" />
+  <img src="https://img.shields.io/badge/Linux-161314?style=for-the-badge&logo=linux&logoColor=E0A3AB" alt="Linux" />
+  <img src="https://img.shields.io/badge/Cisco-161314?style=for-the-badge&logo=cisco&logoColor=E0A3AB" alt="Cisco" />
+  <img src="https://img.shields.io/badge/Modbus_%2F_S7comm-161314?style=for-the-badge&logo=siemens&logoColor=E0A3AB" alt="Siemens S7comm" />
+</p>
+
+</td>
+<td valign="top" width="33%">
+
+#### Applied AI & LLM Systems
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-161314?style=for-the-badge&logo=python&logoColor=E0A3AB" alt="Python" />
+  <img src="https://img.shields.io/badge/OpenCV-161314?style=for-the-badge&logo=opencv&logoColor=E0A3AB" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/PyTorch-161314?style=for-the-badge&logo=pytorch&logoColor=E0A3AB" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Neo4j-161314?style=for-the-badge&logo=neo4j&logoColor=E0A3AB" alt="Neo4j" />
+  <img src="https://img.shields.io/badge/RAG_%26_Agents-161314?style=for-the-badge&logo=openai&logoColor=E0A3AB" alt="AI Agents" />
+</p>
+
+</td>
+<td valign="top" width="33%">
+
+#### Enterprise, DevOps & Data
+<p align="left">
+  <img src="https://img.shields.io/badge/PHP_8.3-161314?style=for-the-badge&logo=php&logoColor=E0A3AB" alt="PHP 8.3" />
+  <img src="https://img.shields.io/badge/JavaScript-161314?style=for-the-badge&logo=javascript&logoColor=E0A3AB" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Docker-161314?style=for-the-badge&logo=docker&logoColor=E0A3AB" alt="Docker" />
+  <img src="https://img.shields.io/badge/Nginx-161314?style=for-the-badge&logo=nginx&logoColor=E0A3AB" alt="Nginx" />
+  <img src="https://img.shields.io/badge/MySQL_%2F_Redis-161314?style=for-the-badge&logo=mysql&logoColor=E0A3AB" alt="MySQL and Redis" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-161314?style=for-the-badge&logo=githubactions&logoColor=E0A3AB" alt="GitHub Actions" />
+</p>
+
+</td>
+</tr>
+</table>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,py,bash,php,js,html,css,linux,docker,nginx,mysql,redis,git,githubactions,vscode&theme=dark&perline=15" alt="Technology Stack Icons" />
@@ -63,13 +113,13 @@ I am **Amir M. Alimadadi** (*Amirmahdi Alimadadi / امیرمهدی علیمدد
 
 ### Executive Career Track
 
-| Tenure | Role | Organization | Key Delivery & Ownership |
+| Tenure | Role | Organization | Scope & Key Systems |
 | :--- | :--- | :--- | :--- |
-| **May 2026 – Present** | **Chief Technology Officer (CTO)** | Tejarat Milan Hooshmand Aras (TMHA) | Enterprise architecture & engineering leadership for Pumbuk E-Commerce, Corporate B2B CRM, Smart Warranty & Labeling, and SDSP Sales Intelligence. |
-| **Mar 2026 – Present** | **Head of Technology Desk** | Asr-e Adineh / Adineh Press News Agency | Newsroom digital modernization, publishing automation, and the AI-Based News Publishing Radar. |
-| **Dec 2025 – May 2026** | **Chief Information Security Officer (CISO)** | Kimiya Johar Rah-e Abrisham | Enterprise information security governance, risk management, hardening baselines, and IT/industrial defensive posture. |
-| **Oct 2025 – Mar 2026** | **IT Infrastructure Manager** | Adineh Press News Agency | Zero-to-one Linux server, network security, automated backup, and 24/7 high-availability infrastructure rebuild. |
-| **Nov 2024** | **Technology & Implementation Officer** | Renofest National Festival | Architecture and live operations of the Participant Management System for high-concurrency national event registration. |
+| **May 2026 – Present** | **Chief Technology Officer (CTO)** | Tejarat Milan Hooshmand Aras (TMHA) | Technology strategy & full-stack leadership for Pumbuk E-Commerce, Corporate B2B CRM, Smart Warranty & Labeling, and SDSP Sales Intelligence. |
+| **Mar 2026 – Present** | **Head of Technology Desk** | Asr-e Adineh / Adineh Press News Agency | Newsroom digital modernization, editorial publishing automation, and the AI-Based News Publishing Radar. |
+| **Dec 2025 – May 2026** | **Chief Information Security Officer (CISO)** | Kimiya Johar Rah-e Abrisham | Enterprise security governance, risk management, hardening baselines, and IT/industrial defensive posture. |
+| **Oct 2025 – Mar 2026** | **IT Infrastructure Manager** | Adineh Press News Agency | Zero-to-one Linux server, network security, automated disaster recovery, and 24/7 high-availability rebuild. |
+| **Nov 2024** | **Technology & Implementation Officer** | Renofest National Festival | Architecture and live operations of the Participant Management System for national student competitions. |
 
 ---
 
@@ -95,10 +145,16 @@ I am **Amir M. Alimadadi** (*Amirmahdi Alimadadi / امیرمهدی علیمدد
 
 ---
 
-### GitHub Analytics & Activity Badges
+### GitHub Analytics & Contribution Telemetry
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=AmirMA-git&theme=dark&hide_border=false&background=0D0B0C&border=2B2426&stroke=2B2426&ring=B66D77&fire=E0A3AB&currStreakLabel=E0A3AB" height="165" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.shion.dev/api?username=AmirMA-git&show_icons=true&bg_color=0D0B0C&title_color=E0A3AB&text_color=CFC6C8&icon_color=B66D77&border_color=2B2426&hide_border=false" height="168" alt="GitHub Stats" />
+  &nbsp;
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=AmirMA-git&layout=compact&bg_color=0D0B0C&title_color=E0A3AB&text_color=CFC6C8&border_color=2B2426&hide_border=false" height="168" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=AmirMA-git&theme=dark&hide_border=false&background=0D0B0C&border=2B2426&stroke=2B2426&ring=B66D77&fire=E0A3AB&currStreakLabel=E0A3AB" height="168" alt="GitHub Streak" />
 </p>
 
 <p align="center">
@@ -107,4 +163,6 @@ I am **Amir M. Alimadadi** (*Amirmahdi Alimadadi / امیرمهدی علیمدد
 
 ---
 
-<sub>© 2027 Amir M. Alimadadi · <a href="https://am-alimadadi.com">am-alimadadi.com</a> · <a href="https://www.linkedin.com/in/amir-m-alimadadi">LinkedIn</a></sub>
+<p align="center">
+  <sub>© 2027 Amir M. Alimadadi · <a href="https://am-alimadadi.com">am-alimadadi.com</a> · <a href="https://www.linkedin.com/in/amir-m-alimadadi">LinkedIn</a></sub>
+</p>
