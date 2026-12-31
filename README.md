@@ -19,6 +19,14 @@
   <img src="https://komarev.com/ghpvc/?username=AmirMA-git&label=Profile%20Views&color=B66D77&style=for-the-badge" alt="Profile Views" />
 </p>
 
+<p align="center">
+  <a href="#open-source-engineering-portfolio-10-ci-verified-repositories">Portfolio</a> &nbsp;·&nbsp;
+  <a href="#core-technology-stack">Tech Stack</a> &nbsp;·&nbsp;
+  <a href="#executive-career-track">Experience</a> &nbsp;·&nbsp;
+  <a href="#verified-credentials-research--honors">Credentials</a> &nbsp;·&nbsp;
+  <a href="#github-analytics--contribution-telemetry">Analytics</a>
+</p>
+
 ---
 
 ### Executive Overview
@@ -42,22 +50,22 @@ I am **Amir M. Alimadadi** (*Amirmahdi Alimadadi / امیرمهدی علیمدد
 ### Open-Source Engineering Portfolio (10 CI-Verified Repositories)
 
 #### Applied AI, LLM Infrastructure & Agentic Systems
-| Repository | CI | Primary Stack | Architecture & Capabilities |
-| :--- | :---: | :--- | :--- |
-| [**`mcp-router-gateway`**](https://github.com/AmirMA-git/mcp-router-gateway) | ![CI](https://img.shields.io/github/actions/workflow/status/AmirMA-git/mcp-router-gateway/ci.yml?style=flat-square&label=CI) | `Python` · `HTML/CSS/JS` | Multi-model LLM router (`Ollama`, `vLLM`, `Gemini`, `Anthropic`) with cost/latency strategies, provider circuit breakers, TTL cache, USD ledger, and observability dashboard. |
-| [**`rag-eval-bench`**](https://github.com/AmirMA-git/rag-eval-bench) | ![CI](https://img.shields.io/github/actions/workflow/status/AmirMA-git/rag-eval-bench/ci.yml?style=flat-square&label=CI) | `Python` | Local-first RAG retrieval & groundedness evaluation suite computing Okapi BM25, Precision@K, Recall@K, MRR, NDCG@K, and faithfulness checks. |
-| [**`llm-guardrail-proxy`**](https://github.com/AmirMA-git/llm-guardrail-proxy) | ![CI](https://img.shields.io/github/actions/workflow/status/AmirMA-git/llm-guardrail-proxy/ci.yml?style=flat-square&label=CI) | `Python` | Zero-dependency enterprise DLP gateway & SDK redacting PII, RFC-1918 IPs, API keys, JWTs, and blocking PEM private keys before outbound LLM dispatch. |
-| [**`soc-triage-agent`**](https://github.com/AmirMA-git/soc-triage-agent) | ![CI](https://img.shields.io/github/actions/workflow/status/AmirMA-git/soc-triage-agent/ci.yml?style=flat-square&label=CI) | `Python` | Two-stage deterministic + optional local-LLM SOC/NetOps/OT triage CLI mapping Linux, Cisco IOS, and industrial alerts into MITRE containment playbooks. |
+| Repository | Primary Stack | Architecture & Capabilities |
+| :--- | :--- | :--- |
+| [**`mcp-router-gateway`**](https://github.com/AmirMA-git/mcp-router-gateway)<br/>![CI](https://img.shields.io/github/actions/workflow/status/AmirMA-git/mcp-router-gateway/ci.yml?style=flat-square&label=CI) | `Python` · `HTML/CSS/JS` | Multi-model LLM router (`Ollama`, `vLLM`, `Gemini`, `Anthropic`) with cost/latency strategies, circuit breakers, TTL cache, CLI runner, and observability dashboard. |
+| [**`rag-eval-bench`**](https://github.com/AmirMA-git/rag-eval-bench)<br/>![CI](https://img.shields.io/github/actions/workflow/status/AmirMA-git/rag-eval-bench/ci.yml?style=flat-square&label=CI) | `Python` | Local-first RAG retrieval & groundedness CLI computing Okapi BM25, Precision@K, Recall@K, MRR, NDCG@K, and answer faithfulness checks. |
+| [**`llm-guardrail-proxy`**](https://github.com/AmirMA-git/llm-guardrail-proxy)<br/>![CI](https://img.shields.io/github/actions/workflow/status/AmirMA-git/llm-guardrail-proxy/ci.yml?style=flat-square&label=CI) | `Python` | Zero-dependency enterprise DLP gateway & SDK redacting PII, Luhn-validated cards, RFC-1918 IPs, API keys, JWTs, and blocking PEM private keys. |
+| [**`soc-triage-agent`**](https://github.com/AmirMA-git/soc-triage-agent)<br/>![CI](https://img.shields.io/github/actions/workflow/status/AmirMA-git/soc-triage-agent/ci.yml?style=flat-square&label=CI) | `Python` | Deterministic + optional local-LLM SOC, NetOps & OT/ICS triage CLI mapping Linux, Cisco IOS, and industrial alerts into MITRE containment playbooks. |
 
 #### OT/ICS Security, DevSecOps & CTO Enterprise Systems
-| Repository | CI | Primary Stack | Architecture & Capabilities |
-| :--- | :---: | :--- | :--- |
-| [**`ics-packet-guard`**](https://github.com/AmirMA-git/ics-packet-guard) | ![CI](https://img.shields.io/github/actions/workflow/status/AmirMA-git/ics-packet-guard/ci.yml?style=flat-square&label=CI) | `C++20` · `Python` · `JS` | Passive, zero-dependency Modbus TCP (502) & Siemens S7comm (102) deep packet inspector with MITRE ATT&CK for ICS alerting and an offline SCADA telemetry HMI. |
-| [**`linux-cis-auditor`**](https://github.com/AmirMA-git/linux-cis-auditor) | ![CI](https://img.shields.io/github/actions/workflow/status/AmirMA-git/linux-cis-auditor/ci.yml?style=flat-square&label=CI) | `Bash` · `Python` | Zero-dependency CIS Benchmark Linux hardening auditor with fleet baseline drift comparison and SARIF 2.1.0 security reporting. |
-| [**`secret-hygiene-gate`**](https://github.com/AmirMA-git/secret-hygiene-gate) | ![CI](https://img.shields.io/github/actions/workflow/status/AmirMA-git/secret-hygiene-gate/ci.yml?style=flat-square&label=CI) | `Python` | Pre-commit & CI secret-leak prevention scanner protecting Git repos and RAG corpora via vendor rules + Shannon entropy scoring (SARIF 2.1.0). |
-| [**`tls-posture-watch`**](https://github.com/AmirMA-git/tls-posture-watch) | ![CI](https://img.shields.io/github/actions/workflow/status/AmirMA-git/tls-posture-watch/ci.yml?style=flat-square&label=CI) | `Python` | Defensive TLS certificate expiration, protocol version, and HTTP security header posture monitor (`HSTS`, `CSP`, `X-Frame-Options`) with Prometheus export. |
-| [**`nginx-ha-kit`**](https://github.com/AmirMA-git/nginx-ha-kit) | ![CI](https://img.shields.io/github/actions/workflow/status/AmirMA-git/nginx-ha-kit/ci.yml?style=flat-square&label=CI) | `Bash` · `Python` | Atomic Nginx blue/green upstream cutover with automatic rollback, AES-256 encrypted disaster-recovery vaults, and Prometheus endpoint probes. |
-| [**`serial-warranty-core`**](https://github.com/AmirMA-git/serial-warranty-core) | ![CI](https://img.shields.io/github/actions/workflow/status/AmirMA-git/serial-warranty-core/ci.yml?style=flat-square&label=CI) | `PHP 8.3` · `JS` · `HTML/CSS` | Strict PHP 8.3 cryptographic HMAC-SHA256 anti-counterfeit serial minting, timing-safe warranty verification, duplicate-scan fraud detection, and ops dashboard. |
+| Repository | Primary Stack | Architecture & Capabilities |
+| :--- | :--- | :--- |
+| [**`ics-packet-guard`**](https://github.com/AmirMA-git/ics-packet-guard)<br/>![CI](https://img.shields.io/github/actions/workflow/status/AmirMA-git/ics-packet-guard/ci.yml?style=flat-square&label=CI) | `C++20` · `Python` · `JS` | Passive, zero-dependency Modbus TCP (502) & Siemens S7comm (102) deep packet inspector with MITRE ATT&CK for ICS alerting and an offline SCADA telemetry HMI. |
+| [**`linux-cis-auditor`**](https://github.com/AmirMA-git/linux-cis-auditor)<br/>![CI](https://img.shields.io/github/actions/workflow/status/AmirMA-git/linux-cis-auditor/ci.yml?style=flat-square&label=CI) | `Bash` · `Python` | Zero-dependency CIS Benchmark Linux hardening auditor (`sshd -T`/`sshd_config.d`, `sysctl`, firewall, `auditd`) with fleet drift comparison and SARIF 2.1.0 reporting. |
+| [**`secret-hygiene-gate`**](https://github.com/AmirMA-git/secret-hygiene-gate)<br/>![CI](https://img.shields.io/github/actions/workflow/status/AmirMA-git/secret-hygiene-gate/ci.yml?style=flat-square&label=CI) | `Python` | Pre-commit & CI secret-leak prevention scanner protecting Git repos and RAG corpora via vendor rules + Shannon entropy scoring (SARIF 2.1.0). |
+| [**`tls-posture-watch`**](https://github.com/AmirMA-git/tls-posture-watch)<br/>![CI](https://img.shields.io/github/actions/workflow/status/AmirMA-git/tls-posture-watch/ci.yml?style=flat-square&label=CI) | `Python` | Defensive TLS certificate expiration, protocol version, and HTTP security header posture monitor (`HSTS`, `CSP`, `X-Frame-Options`) with Prometheus export. |
+| [**`nginx-ha-kit`**](https://github.com/AmirMA-git/nginx-ha-kit)<br/>![CI](https://img.shields.io/github/actions/workflow/status/AmirMA-git/nginx-ha-kit/ci.yml?style=flat-square&label=CI) | `Bash` · `Python` | Atomic Nginx blue/green upstream cutover with automatic rollback, AES-256 encrypted disaster-recovery vaults, and Prometheus endpoint probes. |
+| [**`serial-warranty-core`**](https://github.com/AmirMA-git/serial-warranty-core)<br/>![CI](https://img.shields.io/github/actions/workflow/status/AmirMA-git/serial-warranty-core/ci.yml?style=flat-square&label=CI) | `PHP 8.3` · `JS` · `HTML/CSS` | Strict PHP 8.3 cryptographic HMAC-SHA256 anti-counterfeit serial minting, timing-safe warranty verification, duplicate-scan fraud detection, and ops dashboard. |
 
 ---
 
@@ -148,7 +156,7 @@ I am **Amir M. Alimadadi** (*Amirmahdi Alimadadi / امیرمهدی علیمدد
 ### GitHub Analytics & Contribution Telemetry
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=AmirMA-git&show_icons=true&bg_color=0D0B0C&title_color=E0A3AB&text_color=CFC6C8&icon_color=B66D77&border_color=2B2426&hide_border=false" height="168" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.shion.dev/api?username=AmirMA-git&show_icons=true&hide_rank=true&hide=stars&bg_color=0D0B0C&title_color=E0A3AB&text_color=CFC6C8&icon_color=B66D77&border_color=2B2426&hide_border=false" height="168" alt="GitHub Stats" />
   &nbsp;
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=AmirMA-git&layout=compact&bg_color=0D0B0C&title_color=E0A3AB&text_color=CFC6C8&border_color=2B2426&hide_border=false" height="168" alt="Top Languages" />
 </p>
