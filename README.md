@@ -12,18 +12,18 @@
   <a href="mailto:info@am-alimadadi.com">
     <img src="https://img.shields.io/badge/Email-info%40am--alimadadi.com-1A1718?style=for-the-badge&logo=gmail&logoColor=E0A3AB" alt="Email" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=AmirMA-git&label=Profile%20Views&color=B66D77&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
 
 ### About Me
 
-I am **Amir M. Alimadadi** (*Amirmahdi Alimadadi / امیرمهدی علیمددی*), a **Chief Technology Officer (CTO)**, **IT/OT Cybersecurity Engineer**, and **Enterprise Systems Architect** focused on designing resilient critical infrastructure, secure Linux platforms, and applied AI systems.
+I am **Amir M. Alimadadi** (*Amirmahdi Alimadadi / امیرمهدی علیمددی*), a **Chief Technology Officer (CTO)**, **IT/OT Cybersecurity Engineer**, and **Enterprise AI Architect** focused on building resilient critical infrastructure, hardened Linux platforms, and production LLM systems.
 
 - **Current Leadership**: Chief Technology Officer at **Tejarat Milan Hooshmand Aras (TMHA)** and Head of Technology Desk at **Adineh Press News Agency**.
 - **Prior Executive Mandates**: Chief Information Security Officer (**CISO**) at **Kimiya Johar Rah-e Abrisham** and **IT Infrastructure Manager** at **Adineh Press News Agency**.
-- **Core Specializations**: Industrial Control Systems (**OT/ICS/SCADA**) defense, enterprise Linux & Cisco network architecture, high-availability DevOps, and deterministic applied AI pipelines.
-- **Open-Source Focus**: Most commercial platforms and security architectures I direct live inside private corporate version-control systems. This GitHub profile publishes clean, well-tested, open-source reference tools built from real-world engineering standards.
+- **Open-Source Mission**: Most commercial systems I lead are hosted inside private corporate version-control repositories. This GitHub profile showcases **10 open-source, tested engineering repositories** across **Applied AI / LLM Infrastructure**, **OT/ICS Defense**, **DevOps & SecOps**, and **CTO Enterprise Architecture**.
 
 <p align="center">
   <img src="assets/architecture-matrix.svg" alt="Core Engineering and Leadership Domains" width="100%" />
@@ -31,35 +31,32 @@ I am **Amir M. Alimadadi** (*Amirmahdi Alimadadi / امیرمهدی علیمدد
 
 ---
 
-### Featured Open-Source Engineering Repositories
+### Featured Open-Source Engineering Portfolio (10 Repositories)
 
-| Repository | Category | Primary Stack | Summary |
-| :--- | :--- | :--- | :--- |
-| [**`ics-packet-guard`**](https://github.com/AmirMA-git/ics-packet-guard) | **OT / ICS / SCADA Security** | `C++20` · `Python` · `HTML/CSS/JS` | Passive, zero-dependency Modbus TCP (502) and Siemens S7comm (102) deep packet inspector with MITRE ATT&CK for ICS alerting and an offline SCADA telemetry HMI. |
-| [**`linux-cis-auditor`**](https://github.com/AmirMA-git/linux-cis-auditor) | **SecOps & Linux Hardening** | `Bash` · `Python` | Zero-dependency CIS Benchmark Linux security auditor (`sshd`, `sysctl`, firewall, `auditd`, socket surface) with fleet drift comparison and SARIF 2.1.0 CI reporting. |
-| [**`soc-triage-agent`**](https://github.com/AmirMA-git/soc-triage-agent) | **Applied AI / SecOps** | `Python` | Deterministic + LLM-assisted SOC, NetOps, and OT/ICS incident triage CLI mapping Linux, Cisco IOS, and industrial logs into prioritized MITRE containment playbooks. |
-| [**`nginx-ha-kit`**](https://github.com/AmirMA-git/nginx-ha-kit) | **DevOps & High Availability** | `Bash` · `Python` | Atomic Nginx blue/green cutover CLI with health gating and automatic rollback, AES-256 encrypted disaster-recovery vaults, and Prometheus endpoint probes. |
-| [**`serial-warranty-core`**](https://github.com/AmirMA-git/serial-warranty-core) | **Enterprise Architecture** | `PHP 8.3` · `JS` · `HTML/CSS` | Strict-typed PHP 8.3 cryptographic HMAC-SHA256 anti-counterfeit serial minting, constant-time warranty verification, duplicate-scan fraud alerting, and ops dashboard. |
+#### AI, LLM & Agentic Systems
+| Repository | Stack | Engineering Focus |
+| :--- | :--- | :--- |
+| [**`mcp-router-gateway`**](https://github.com/AmirMA-git/mcp-router-gateway) | `Python` · `HTML/CSS/JS` | Multi-model LLM router with cost/latency selection, provider circuit breakers, TTL response cache, USD spend ledger, and a live observability dashboard. |
+| [**`rag-eval-bench`**](https://github.com/AmirMA-git/rag-eval-bench) | `Python` | Local-first RAG retrieval & groundedness evaluation suite implementing Okapi BM25, Precision@K, Recall@K, MRR, NDCG@K, and answer faithfulness checks. |
+| [**`llm-guardrail-proxy`**](https://github.com/AmirMA-git/llm-guardrail-proxy) | `Python` | Zero-dependency enterprise DLP proxy & SDK scrubbing PII, internal IPs, API keys, and private keys before outbound prompts reach external LLM APIs. |
+| [**`soc-triage-agent`**](https://github.com/AmirMA-git/soc-triage-agent) | `Python` | Deterministic + LLM-assisted SOC, NetOps & OT/ICS triage CLI mapping Linux, Cisco IOS, and industrial alerts into MITRE ATT&CK containment playbooks. |
+
+#### OT/ICS Security, DevSecOps & CTO Enterprise Systems
+| Repository | Stack | Engineering Focus |
+| :--- | :--- | :--- |
+| [**`ics-packet-guard`**](https://github.com/AmirMA-git/ics-packet-guard) | `C++20` · `Python` · `JS` | Passive, zero-dependency Modbus TCP (502) & Siemens S7comm (102) deep packet inspector with MITRE ATT&CK for ICS alerting and an offline SCADA telemetry HMI. |
+| [**`linux-cis-auditor`**](https://github.com/AmirMA-git/linux-cis-auditor) | `Bash` · `Python` | Zero-dependency CIS Linux hardening auditor with fleet baseline configuration-drift detection and SARIF 2.1.0 CI reporting. |
+| [**`secret-hygiene-gate`**](https://github.com/AmirMA-git/secret-hygiene-gate) | `Python` | Pre-commit & CI secret-leak prevention scanner protecting Git repos and RAG datasets via vendor rules + Shannon entropy scoring (SARIF 2.1.0). |
+| [**`tls-posture-watch`**](https://github.com/AmirMA-git/tls-posture-watch) | `Python` | Defensive TLS certificate expiry, protocol version, and HTTP security header monitor (`HSTS`, `CSP`, `X-Frame-Options`) with Prometheus metrics. |
+| [**`nginx-ha-kit`**](https://github.com/AmirMA-git/nginx-ha-kit) | `Bash` · `Python` | Atomic Nginx blue/green cutover CLI with automatic rollback, AES-256 encrypted disaster-recovery vaults, and Prometheus endpoint probes. |
+| [**`serial-warranty-core`**](https://github.com/AmirMA-git/serial-warranty-core) | `PHP 8.3` · `JS` · `HTML/CSS` | Strict PHP 8.3 cryptographic HMAC-SHA256 anti-counterfeit serial minting, timing-safe warranty verification, duplicate-scan fraud detection, and ops dashboard. |
 
 ---
 
 ### Core Technology Stack
 
-<p align="left">
-  <img src="https://img.shields.io/badge/C%2B%2B20-161314?style=for-the-badge&logo=cplusplus&logoColor=E0A3AB" alt="C++20" />
-  <img src="https://img.shields.io/badge/Python-161314?style=for-the-badge&logo=python&logoColor=E0A3AB" alt="Python" />
-  <img src="https://img.shields.io/badge/Bash-161314?style=for-the-badge&logo=gnubash&logoColor=E0A3AB" alt="Bash" />
-  <img src="https://img.shields.io/badge/PHP_8.3-161314?style=for-the-badge&logo=php&logoColor=E0A3AB" alt="PHP 8.3" />
-  <img src="https://img.shields.io/badge/JavaScript-161314?style=for-the-badge&logo=javascript&logoColor=E0A3AB" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Linux-161314?style=for-the-badge&logo=linux&logoColor=E0A3AB" alt="Linux" />
-  <img src="https://img.shields.io/badge/Docker-161314?style=for-the-badge&logo=docker&logoColor=E0A3AB" alt="Docker" />
-  <img src="https://img.shields.io/badge/Nginx-161314?style=for-the-badge&logo=nginx&logoColor=E0A3AB" alt="Nginx" />
-  <img src="https://img.shields.io/badge/Cisco_Networking-161314?style=for-the-badge&logo=cisco&logoColor=E0A3AB" alt="Cisco" />
-  <img src="https://img.shields.io/badge/MySQL-161314?style=for-the-badge&logo=mysql&logoColor=E0A3AB" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Redis-161314?style=for-the-badge&logo=redis&logoColor=E0A3AB" alt="Redis" />
-  <img src="https://img.shields.io/badge/Neo4j-161314?style=for-the-badge&logo=neo4j&logoColor=E0A3AB" alt="Neo4j" />
-  <img src="https://img.shields.io/badge/OpenCV-161314?style=for-the-badge&logo=opencv&logoColor=E0A3AB" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-161314?style=for-the-badge&logo=githubactions&logoColor=E0A3AB" alt="GitHub Actions" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,py,bash,php,js,html,css,linux,docker,nginx,mysql,redis,git,githubactions,vscode&theme=dark&perline=15" alt="Technology Stack Icons" />
 </p>
 
 ---
@@ -98,20 +95,16 @@ I am **Amir M. Alimadadi** (*Amirmahdi Alimadadi / امیرمهدی علیمدد
 
 ---
 
-### GitHub Overview
+### GitHub Analytics & Activity Badges
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmirMA-git&layout=compact&bg_color=0D0B0C&title_color=E0A3AB&text_color=CFC6C8&border_color=2B2426&hide_border=false" height="165" alt="Top Languages" />
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api?username=AmirMA-git&show_icons=true&bg_color=0D0B0C&title_color=E0A3AB&text_color=CFC6C8&icon_color=B66D77&border_color=2B2426&hide_border=false" height="165" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=AmirMA-git&theme=dark&hide_border=false&background=0D0B0C&border=2B2426&stroke=2B2426&ring=B66D77&fire=E0A3AB&currStreakLabel=E0A3AB" height="165" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AmirMA-git&bg_color=0D0B0C&color=CFC6C8&line=B66D77&point=E0A3AB&area=true&area_color=B66D77&hide_border=false" width="100%" alt="GitHub Activity Graph" />
 </p>
 
 ---
 
-### Governance & Responsible Use
-
-All security and infrastructure auditing repositories published under this account are released strictly for **authorized defensive engineering, compliance verification, and controlled laboratory research**. Organizations and individuals deploying these tools remain solely responsible for obtaining written authorization and complying with all applicable regulations.
-
-<p align="center">
-  <sub>© 2027 Amir M. Alimadadi · <a href="https://am-alimadadi.com">am-alimadadi.com</a> · <a href="https://www.linkedin.com/in/amir-m-alimadadi">LinkedIn</a> · Built for clarity, reliability, and engineering rigor.</sub>
-</p>
+<sub>© 2027 Amir M. Alimadadi · <a href="https://am-alimadadi.com">am-alimadadi.com</a> · <a href="https://www.linkedin.com/in/amir-m-alimadadi">LinkedIn</a></sub>
